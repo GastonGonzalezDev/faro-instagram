@@ -1,0 +1,9 @@
+# Locución alegre versión Facebook/Shopify (Piper es_AR-daniela-high, length 1.05, noise 0.85, noise-w 1.0, +4% tono, realce 3 kHz). segundo|texto
+0.2|¿Y si este año aprendés algo que te sirva de verdad?
+3.3|¡Llegó Faro Ediciones! Libros y cursos que te enseñan de verdad.
+7.15|¡Reparar placas de aire acondicionado!
+9.95|¡Ordenar tu plata y llegar a fin de mes!
+12.75|¡Tus primeras piezas de cerámica!
+15.55|¡Decorar tu casa con lo que ya tenés!
+18.35|¡Y vender dulces caseros!
+21.2|¡Elegí tu libro y empezá hoy! Pagás en pesos, con Mercado Pago.
